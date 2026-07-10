@@ -13,6 +13,7 @@ const app = express();
 app.use(
   require("cors")({
     origin: constant.ALLOWED_ORIGINS,
+     credentials: true,
     methods: "GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS",
   })
 );
